@@ -1,5 +1,4 @@
 'use strict';
-// Dawn of Darkness tribute — top-down RPG crawler sim.
 const SIM = (() => {
   const T = DATA.tile;
   function create() { return { phase: 'title', level: 0, score: 0, time: 0, s: null, msg: '', msgT: 0, rescued: false }; }
@@ -60,7 +59,7 @@ const SIM = (() => {
     const p = s.s.p;
     if (!p.alive || p.inv > 0) return;
     p.hp -= dmg; p.inv = 0.7; burst(s, p.x, p.y, '#ef5350', 8);
-    if (p.hp <= 0) { p.hp = 0; p.alive = false; s.phase = 'dead'; toast(s, 'ROARKE FALLS'); }
+    if (p.hp <= 0) { p.hp = 0; p.alive = false; s.phase = 'dead'; toast(s, 'CORVIN FALLS'); }
   }
   function switchWeapon(s, dir) {
     const p = s.s.p, owned = DATA.weaponOrder.filter(w => p.inv2.includes(w));
@@ -99,7 +98,7 @@ const SIM = (() => {
     s.score += f.score;
     burst(s, f.x, f.y, f.color, f.boss ? 34 : 12);
     toast(s, `${DATA.foes[f.type].name} slain`);
-    if (f.boss) { s.rescued = true; toast(s, 'THE MAW FALLS — SYLMARIL IS FREE'); }
+    if (f.boss) { s.rescued = true; toast(s, 'THE MAW FALLS — ELOWEN IS FREE'); }
   }
   function step(s, inp, dt) {
     s.time += dt;
@@ -115,7 +114,7 @@ const SIM = (() => {
     }
     if (s.phase === 'levelclear') {
       s.score += 400;
-      if (s.level + 1 >= DATA.levels.length) { s.phase = s.rescued ? 'win' : 'win'; toast(s, 'DAWN BREAKS — SYLMARIL IS SAVED'); return; }
+      if (s.level + 1 >= DATA.levels.length) { s.phase = s.rescued ? 'win' : 'win'; toast(s, 'DAWN BREAKS — ELOWEN IS SAVED'); return; }
       s.level++; loadLevel(s); return;
     }
     if (s.phase !== 'play') return;

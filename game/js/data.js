@@ -1,10 +1,8 @@
 'use strict';
-// Dawn of Darkness v5.15 — fan tribute.
-// Real evidence: Quake2 total-conversion RPG mod by Roarkes/EricBoyceU.
-// Player: Roarke the Merciless, Ruby Knight of the Lucitan Guard,
-// imprisoned in Manawyd Monastery by the Cheitan Empire; must escape and
-// find daughter Sylmaril. Levels named in readme: Citadel Docks,
-// Accursed Lands, The Way Through, Cheitan Guns, The Death Engine,
+// Player: Corvin the Merciless, Ruby Knight of the Halcyr Guard,
+// imprisoned in Greymoor Monastery by the Vashar Empire; must escape and
+// find daughter Elowen. Levels named in readme: Citadel Docks,
+// Accursed Lands, The Way Through, Vashar Guns, The Death Engine,
 // Into the Earth, Mine Docks, underwater cave, castle, cathedral.
 // Weapons per cheat list: Dagger, Bow, Crossbow, Ancestral Sword,
 // Blunderbuss, Shovel, Torch.
@@ -20,23 +18,23 @@ const DATA = {
   },
   weaponOrder: ['dagger', 'sword', 'bow', 'crossbow', 'blunder'],
   levels: [
-    { name: 'MANAWYD MONASTERY — CELL BLOCK', depth: 'escape', w: 20, h: 14, seed: 3,
+    { name: 'GREYMOOR MONASTERY — CELL BLOCK', depth: 'escape', w: 20, h: 14, seed: 3,
       foes: [['thrall', 4], ['rat', 3]], pickups: [['dagger', 1, 2]], exitName: 'the yard' },
     { name: 'CITADEL DOCKS', depth: 'the war reaches the water', w: 22, h: 15, seed: 11,
       foes: [['thrall', 5], ['hound', 3], ['acolyte', 2]], pickups: [['bow', 6, 3], ['potion', 3, 10]], exitName: 'the pass' },
     { name: 'ACCURSED LANDS', depth: 'rot and old magic', w: 24, h: 16, seed: 29,
       foes: [['hound', 5], ['acolyte', 4], ['thrall', 3]], pickups: [['crossbow', 4, 4], ['sword', 18, 8], ['potion', 10, 12]], exitName: 'the causeway' },
-    { name: 'CHEITAN GUNS', depth: 'their artillery wakes', w: 26, h: 17, seed: 53,
+    { name: 'VASHAR GUNS', depth: 'their artillery wakes', w: 26, h: 17, seed: 53,
       foes: [['hound', 6], ['acolyte', 5], ['knight', 2]], pickups: [['blunder', 8, 4], ['potion', 14, 14], ['potion', 20, 6]], exitName: 'the keep' },
-    { name: 'INTO THE EARTH — THE MAW OF MANAWYD', depth: 'where Sylmaril is held', w: 24, h: 16, seed: 97,
+    { name: 'INTO THE EARTH — THE MAW OF GREYMOOR', depth: 'where Elowen is held', w: 24, h: 16, seed: 97,
       foes: [['knight', 3], ['acolyte', 4], ['maw', 1]], pickups: [['sword', 4, 4], ['potion', 12, 12]], exitName: 'her cell' },
   ],
   foes: {
     rat:     { name: 'Cell Rat',    hp: 12, speed: 120, dmg: 5,  r: 7,  score: 40,  color: '#a1887f', xp: 10 },
     thrall:  { name: 'Dark Thrall', hp: 35, speed: 80,  dmg: 12, r: 11, score: 120, color: '#7e57c2', xp: 25 },
-    hound:   { name: 'Hound of Cheit',hp: 50, speed: 130, dmg: 16, r: 12, score: 180, color: '#ef5350', xp: 35 },
-    acolyte: { name: 'Cheitan Acolyte',hp: 40, speed: 65, dmg: 18, r: 11, score: 200, color: '#26a69a', xp: 40, ranged: true },
-    knight:  { name: 'Cheitan Knight',hp: 110,speed: 55, dmg: 26, r: 15, score: 450, color: '#78909c', xp: 90, heavy: true },
+    hound:   { name: 'Hound of Vash',hp: 50, speed: 130, dmg: 16, r: 12, score: 180, color: '#ef5350', xp: 35 },
+    acolyte: { name: 'Vashar Acolyte',hp: 40, speed: 65, dmg: 18, r: 11, score: 200, color: '#26a69a', xp: 40, ranged: true },
+    knight:  { name: 'Vashar Knight',hp: 110,speed: 55, dmg: 26, r: 15, score: 450, color: '#78909c', xp: 90, heavy: true },
     maw:     { name: 'The Maw',      hp: 420,speed: 60, dmg: 30, r: 24, score: 2000,color: '#b71c1c', xp: 250, boss: true },
   },
   pickups: {

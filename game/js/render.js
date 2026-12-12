@@ -47,7 +47,7 @@ const RENDER = (() => {
       if (f.boss) { ctx.fillStyle = '#000'; ctx.fillRect(X - f.r, Y - f.r - 9, f.r * 2, 5); ctx.fillStyle = '#ef5350'; ctx.fillRect(X - f.r, Y - f.r - 9, f.r * 2 * f.hp / f.maxHp, 5); }
       else if (f.hp < f.maxHp) { ctx.fillStyle = '#000'; ctx.fillRect(X - f.r, Y - f.r - 6, f.r * 2, 3); ctx.fillStyle = '#ef5350'; ctx.fillRect(X - f.r, Y - f.r - 6, f.r * 2 * f.hp / f.maxHp, 3); }
     }
-    // player: Roarke — ruby knight
+    // player: Corvin — ruby knight
     const p = g.p;
     if (p.alive) {
       const X = ox + p.x, Y = oy + p.y;
@@ -75,7 +75,7 @@ const RENDER = (() => {
     // HUD
     ctx.fillStyle = 'rgba(0,0,0,0.7)'; ctx.fillRect(0, 0, VW, 54);
     ctx.font = 'bold 13px monospace'; ctx.textAlign = 'left';
-    ctx.fillStyle = '#7e57c2'; ctx.fillText(`ROARKE — ${DATA.levels[s.level].name}`, 12, 18);
+    ctx.fillStyle = '#7e57c2'; ctx.fillText(`CORVIN — ${DATA.levels[s.level].name}`, 12, 18);
     ctx.fillStyle = '#ef5350'; ctx.fillText(`HP ${Math.ceil(g.p.hp)}/${g.p.maxHp}`, 12, 36);
     const w = DATA.weapons[p.weapon];
     ctx.fillStyle = '#ffd54f'; ctx.fillText(`${w.name.toUpperCase()}`, 160, 36);
@@ -97,13 +97,13 @@ const RENDER = (() => {
     for (let i = 0; i < 90; i++) { ctx.fillStyle = `rgba(255,255,255,${0.12 + (i % 4) * 0.1})`; ctx.fillRect((i * 127) % VW, (i * 83) % VH, 2, 2); }
     ctx.textAlign = 'center';
     ctx.fillStyle = '#7e57c2'; ctx.font = 'bold 46px monospace';
-    ctx.fillText('DAWN OF DARKNESS', VW / 2, VH / 2 - 90);
+    ctx.fillText('MONASTERY BREAKOUT', VW / 2, VH / 2 - 90);
     ctx.fillStyle = '#ef5350'; ctx.font = 'bold 20px monospace';
-    ctx.fillText('v5.15 — Quake II total conversion tribute', VW / 2, VH / 2 - 56);
+    ctx.fillText('Unofficial fan game', VW / 2, VH / 2 - 56);
     ctx.fillStyle = '#aaa'; ctx.font = '14px monospace';
-    ctx.fillText('You are ROARKE THE MERCILESS, Ruby Knight of the Lucitan Guard,', VW / 2, VH / 2 - 14);
-    ctx.fillText('imprisoned in Manawyd Monastery by the Cheitan Empire.', VW / 2, VH / 2 + 8);
-    ctx.fillText('Escape. Fight through the war. Find your daughter Sylmaril.', VW / 2, VH / 2 + 30);
+    ctx.fillText('You are CORVIN THE MERCILESS, Ruby Knight of the Halcyr Guard,', VW / 2, VH / 2 - 14);
+    ctx.fillText('imprisoned in Greymoor Monastery by the Vashar Empire.', VW / 2, VH / 2 + 8);
+    ctx.fillText('Escape. Fight through the war. Find your daughter Elowen.', VW / 2, VH / 2 + 30);
     ctx.fillStyle = '#ffd54f'; ctx.font = 'bold 16px monospace';
     ctx.fillText('WASD move · J/Space strike · Q/E weapon · ENTER begin', VW / 2, VH / 2 + 76);
     ctx.fillStyle = '#fff'; ctx.font = 'bold 20px monospace';
@@ -114,11 +114,11 @@ const RENDER = (() => {
     ctx.textAlign = 'center';
     ctx.fillStyle = s.phase === 'win' ? '#ffd54f' : '#ef5350';
     ctx.font = 'bold 36px monospace';
-    ctx.fillText(s.phase === 'win' ? 'DAWN BREAKS' : 'ROARKE FALLS', VW / 2, VH / 2 - 30);
+    ctx.fillText(s.phase === 'win' ? 'DAWN BREAKS' : 'CORVIN FALLS', VW / 2, VH / 2 - 30);
     ctx.fillStyle = '#fff'; ctx.font = '17px monospace';
     ctx.fillText(`SCORE ${s.score}`, VW / 2, VH / 2 + 12);
     ctx.fillStyle = s.phase === 'win' ? '#a5d6a7' : '#888'; ctx.font = '14px monospace';
-    ctx.fillText(s.phase === 'win' ? 'Sylmaril is safe. The Lucitan Guard remembers.' : 'The monastery keeps its prisoner.');
+    ctx.fillText(s.phase === 'win' ? 'Elowen is safe. The Halcyr Guard remembers.' : 'The monastery keeps its prisoner.');
     ctx.fillStyle = '#ffd54f'; ctx.font = 'bold 16px monospace';
     ctx.fillText('ENTER — title', VW / 2, VH / 2 + 60);
   }

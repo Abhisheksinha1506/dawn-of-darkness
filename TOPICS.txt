@@ -1,5 +1,8 @@
-rpg
 dungeon-crawler
 fantasy
-fan-remake
 html5
+rpg
+fan-game
+browser-game
+html5-canvas
+javascript
