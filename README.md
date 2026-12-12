@@ -1,5 +1,7 @@
 # Dawn of Darkness — Fan Tribute
 
+![Concept art: A red-cloaked knight with an ancestral sword breaks out of a monastery cell block into a blood-red dawn.](docs/concept-art.svg)
+
 ## Overview
 Dawn of Darkness v5.15 is one of the most ambitious **Quake II total
 conversions** ever made — a full action RPG by Roarkes and EricBoyceU.
