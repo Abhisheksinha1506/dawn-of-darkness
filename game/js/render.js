@@ -99,7 +99,7 @@ const RENDER = (() => {
     ctx.fillStyle = '#7e57c2'; ctx.font = 'bold 46px monospace';
     ctx.fillText('MONASTERY BREAKOUT', VW / 2, VH / 2 - 90);
     ctx.fillStyle = '#ef5350'; ctx.font = 'bold 20px monospace';
-    ctx.fillText('Unofficial fan game', VW / 2, VH / 2 - 56);
+    ctx.fillText('Break out. Bring the child home.', VW / 2, VH / 2 - 56);
     ctx.fillStyle = '#aaa'; ctx.font = '14px monospace';
     ctx.fillText('You are CORVIN THE MERCILESS, Ruby Knight of the Halcyr Guard,', VW / 2, VH / 2 - 14);
     ctx.fillText('imprisoned in Greymoor Monastery by the Vashar Empire.', VW / 2, VH / 2 + 8);

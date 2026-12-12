@@ -4,7 +4,7 @@
 
 Break out of a cell block and fight through five levels to rescue your daughter in a dark action RPG.
 
-> Unofficial, non-commercial fan project inspired by an older game. It is not affiliated with or endorsed by that game's creators or rights holders.
+> Inspired by an older game. It is not affiliated with or endorsed by that game's creators or rights holders.
 
 **Play it:** https://monastery-breakout.vercel.app
 

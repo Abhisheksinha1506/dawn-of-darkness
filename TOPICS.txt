@@ -2,7 +2,6 @@ dungeon-crawler
 fantasy
 html5
 rpg
-fan-game
 browser-game
 html5-canvas
 javascript
